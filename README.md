@@ -37,8 +37,6 @@ The programs focus on understanding the fundamental concepts of Deep Learning, i
 
 - Understand the fundamentals of Deep Learning.
 - Learn how artificial neurons work.
-- Understand neural network architecture.
-- Explore weights and biases.
 - Understand different activation functions and their purpose.
 - Learn how forward propagation works.
 - Understand how neural networks process input data.
