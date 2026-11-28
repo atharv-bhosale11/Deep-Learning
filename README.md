@@ -32,8 +32,6 @@ The programs focus on understanding the fundamental concepts of Deep Learning, i
 - Basic Python Programming
 - NumPy Fundamentals
 - Basic Mathematics
-- Linear Algebra Fundamentals
-- Basic Understanding of Machine Learning
 
 ## Learning Objectives
 
