@@ -26,11 +26,6 @@ This repository contains concept-wise Deep Learning programs implemented using P
 
 - Understanding Deep Learning fundamentals.
 - Implementing neural network architectures from scratch.
-- Exploring activation and loss functions.
-- Understanding forward propagation and backpropagation.
-- Building and training neural networks.
-- Exploring CNN, RNN and Transformer architectures.
-- Applying Deep Learning concepts through practical Python programs.
 
 ## 👨‍💻 Author
 
