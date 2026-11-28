@@ -24,8 +24,16 @@ This repository contains concept-wise Deep Learning programs implemented using P
 
 ## 🎯 Learning Objectives
 
-- Understanding Deep Learning fundamentals.
-- Implementing neural network architectures from scratch.
+- Understanding fundamental Deep Learning concepts and neural network architectures.
+- Implementing Artificial Neural Networks and understanding their training process.
+- Exploring activation functions, loss functions and optimization techniques.
+- Understanding forward propagation, backpropagation and gradient calculations.
+- Building and training neural networks using TensorFlow.
+- Applying feedforward networks to practical problems.
+- Understanding image processing and Convolutional Neural Networks (CNNs).
+- Exploring Recurrent Neural Networks (RNNs) for sequential data.
+- Understanding Transformer architectures and attention mechanisms.
+- Developing practical Deep Learning solutions through Python programming.
 
 ## 👨‍💻 Author
 
